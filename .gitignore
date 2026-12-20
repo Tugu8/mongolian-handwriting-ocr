@@ -1,0 +1,10 @@
+__pycache__/
+# Гар бичмэлд хүний нэр байгаа тул нийтлэхгүй
+dataset/
+tessdata/
+trocr-finetuned/
+export/
+results/*
+!results/comparison.csv
+!results/fig_training.png
+*.zip

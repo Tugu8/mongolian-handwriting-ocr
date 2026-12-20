@@ -1,0 +1,11 @@
+torch
+transformers>=5
+accelerate
+opencv-python
+numpy
+scipy
+pandas
+pillow
+jiwer
+pytesseract
+matplotlib
